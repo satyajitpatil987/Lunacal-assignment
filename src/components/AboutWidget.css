@@ -1,0 +1,43 @@
+.about-widget {
+  width: 400px;
+  background: #2b2e36;
+  color: #ffffff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.4);
+}
+
+.tabs {
+  display: flex;
+  justify-content: space-between;
+  background: #1f2229;
+  border-radius: 30px;
+  padding: 5px;
+  margin-bottom: 15px;
+}
+
+.tabs button {
+  flex: 1;
+  border: none;
+  background: transparent;
+  color: #bbb;
+  padding: 10px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.tabs button.active {
+  background: #0f1115;
+  color: #fff;
+  box-shadow: 0 0 6px rgba(0,0,0,0.4);
+}
+
+.content {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #d1d1d1;
+  max-height: 150px;
+  overflow-y: auto;
+}

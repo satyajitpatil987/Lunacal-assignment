@@ -1,0 +1,123 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+  background-color: #0f172a;
+  color: #f8fafc;
+}
+
+.container {
+  display: flex;
+  justify-content: flex-end;
+  padding: 2rem;
+}
+
+.widgets {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 45%;
+}
+
+/* Widget styling */
+.widget {
+  background-color: #1e293b;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.widget:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(255, 255, 255, 0.15);
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 1rem;
+  background-color: #0f172a;
+  border-radius: 2rem;
+  padding: 0.5rem;
+}
+
+.tab {
+  flex: 1;
+  text-align: center;
+  padding: 0.6rem 0;
+  border-radius: 2rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-weight: 500;
+  color: #cbd5e1;
+}
+
+.tab.active {
+  background-color: #000;
+  color: #fff;
+}
+
+/* Scrollable content */
+.widget-content {
+  max-height: 150px;
+  overflow-y: auto;
+  line-height: 1.5;
+  scrollbar-width: thin;
+  scrollbar-color: #475569 transparent;
+}
+
+/* Gallery */
+.gallery-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.gallery-actions button {
+  background-color: #0f172a;
+  border: none;
+  color: #fff;
+  border-radius: 9999px;
+  padding: 0.4rem 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.gallery-actions button:hover {
+  background-color: #334155;
+}
+
+.gallery {
+  display: flex;
+  overflow-x: auto;
+  gap: 1rem;
+  scrollbar-width: thin;
+}
+
+.gallery img {
+  height: 100px;
+  width: 140px;
+  border-radius: 10px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* Responsiveness (≥768px) */
+@media (max-width: 1024px) {
+  .widgets {
+    width: 70%;
+  }
+}
+
+@media (max-width: 768px) {
+  .widgets {
+    width: 90%;
+  }
+}
